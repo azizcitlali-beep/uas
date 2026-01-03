@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lore Teyvat — Genshin Impact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    background: #f4f5fb;
+    font-family: "Inter", sans-serif;
+    color: #222;
+    overflow-x: hidden;
+    transition: 0.4s;
+}
+.dark-mode { background: #11121a; color: #ddd; }
+
+.reveal { opacity: 0; transform: translateY(40px); transition: 0.8s; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    padding: 12px 0;
+}
+.dark-mode header {
+    background: rgba(20,20,28,0.9);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav {
+    max-width: 1300px; margin: auto;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0 20px;
+}
+.logo {
+    font-family: "Cinzel"; font-size: 28px; font-weight: 700;
+}
+
+.toggle-dark {
+    margin-left: 15px; cursor: pointer;
+    padding: 7px 14px; border-radius: 6px;
+    background: #222; color: #fff;
+}
+
+.hero {
+    height: 380px;
+    background-image: url('https://upload-os-bbs.hoyolab.com/upload/2023/06/12/2222222.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-attachment: fixed;
+}
+
+.particles {
+    position: absolute; inset: 0;
+    overflow: hidden; pointer-events: none;
+}
+.particles span {
+    position: absolute;
+    width: 6px; height: 6px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 50%;
+    filter: blur(1px);
+    animation: floatUp 6s linear infinite;
+}
+@keyframes floatUp {
+    from { transform: translateY(80vh); opacity: 0; }
+    30%  { opacity: 1; }
+    to   { transform: translateY(-20vh); opacity: 0; }
+}
+
+.article-container {
+    max-width: 1000px; margin: auto;
+    margin-top: -70px; margin-bottom: 40px;
+    background: #fffffff5;
+    border-radius: 18px;
+    padding: 45px;
+    border: 3px solid #d6c298;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+.dark-mode .article-container {
+    background: #1b1b25d9; border-color: #74633f;
+}
+
+.article-title {
+    font-family: "Cinzel"; font-size: 40px;
+    margin-bottom: 10px;
+}
+.meta { color: #777; margin-bottom: 25px; }
+.dark-mode .meta { color: #aaa; }
+
+.multi-column {
+    column-count: 2;
+    column-gap: 40px;
+    text-align: justify;
+    margin: 35px 0;
+}
+@media(max-width:900px){ .multi-column { column-count: 1; } }
+
+.highlight {
+    background: #faf5e6;
+    border-left: 5px solid #d7be88;
+    padding: 18px 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+.dark-mode .highlight {
+    background: #27231c; border-color: #a89263;
+}
+
+.gallery {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(3,1fr);
+    margin: 35px 0;
+}
+.gallery img {
+    width: 100%; border-radius: 12px;
+    height: 180px; object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    color: #888;
+}
+.dark-mode footer { color: #999; }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="nav">
+        <div class="logo">Genshin Impact</div>
+        <nav>
+            <ul style="display:flex; gap:18px; list-style:none; margin:0;">
+                <li><a href="index.html" style="text-decoration:none; color:inherit;">Home</a></li>
+                <li><a href="halaman2.html" style="text-decoration:none; color:inherit;font-weight:700">Pengetahuan</a></li>
+                <li><a href="halaman3.html" style="text-decoration:none; color:inherit;">Gallery</a></li>
+                <li><a href="halaman4.html" style="text-decoration:none; color:inherit">Formulir</a></li>
+            </ul>
+        </nav>
+        <div>
+            <span class="toggle-dark" onclick="dark()">Mode</span>
+        </div>
+    </div>
+</header>
+
+<div class="hero">
+    <div class="particles" id="particles"></div>
+</div>
+
+<div class="article-container reveal">
+    <h1 class="article-title">Kedatangan Phanes - Primordial One</h1>
+    <div class="meta">Artikel Lore · HoYoverse</div>
+
+    <div class="Multi">
+        Di antara seluruh misteri Genshin Impact, tidak ada yang lebih gelap dan lebih penting daripada Primordial One—entitas pertama yang diyakini menciptakan bentuk awal dunia Teyvat. Meskipun tidak pernah ditampilkan langsung, keberadaannya mempengaruhi sejarah, perang kosmik, hingga struktur dunia saat ini. Informasi tentangnya tersebar dalam fragmen—buku kuno, artefak, rekaman Enkanomiya, dan mitos terlarang.
+        <br><br>
+        Primordial One bukan hanya legenda—ia adalah kunci untuk memahami siapa yang benar-benar mengendalikan dunia, dan mengapa semua kebenaran disembunyikan dari manusia.
+    </div>
+
+    <div class="highlight reveal">
+        <strong>“Dalam bayang-bayang sejarah yang terhapus, kebenaran menunggu untuk ditemukan.”</strong>
+    </div>
+
+    <div class="gallery reveal">
+        <img src="https://preview.redd.it/the-primordial-one-the-god-beyond-the-sky-with-wings-and-v0-w55ruwmhi3cf1.jpeg?auto=webp&s=76ab6341b598fca1986308afd18af3894aaaa250">
+        <img src="https://staticg.sportskeeda.com/editor/2025/07/08a22-17537410923782-1920.jpg">
+        <img src="https://static.wikia.nocookie.net/gensin-impact/images/7/7b/Black_Dragon.png/revision/latest/scale-to-width-down/1200?cb=20250122012009">
+    </div>
+
+    <h2 class="reveal" style="font-family:Cinzel; margin-top:40px;">Descenders</h2>
+    <p class="reveal" style="text-align:justify;">
+        adalah istilah yang digunakan oleh berbagai tokoh di Genshin Impact untuk individu yang mampu melampaui "hukum" Teyvat dan memengaruhi nasibnya. Istilah ini biasanya digunakan untuk orang asing dari lautan bintang, meskipun dihipotesiskan oleh Rene bahwa mungkin saja entitas asli Teyvat menjadi Keturunan juga.
+
+        Pengembara dikenal sebagai Keturunan Keempat, dan Kukulkan menyebut Prinsip Surgawi sebagai yang lain,[1] dengan Penguasa Kecil Kusanali menganggap mereka adalah yang Pertama, khususnya
+    </p>
+
+    <h2 class="reveal" style="font-family:Cinzel; margin-top:40px;">Nibelung - The Second Who Came</h2>
+    <p class="reveal" style="text-align:justify;">
+        Nibelung, juga dikenal sebagai Kedua Yang Datang dan sebagai Takoja Ianikuinen oleh Frostmoon Scions, adalah Raja Naga dan Keturunan Kedua Teyvat yang menguasai planet ini sebelum kedatangan Prinsip Surgawi. [Catatan 1] Dia adalah pencipta Tiga Bulan dan dewi mereka, yang dia tunjuk untuk mengatur dunia saat dia pergi ke lautan bintang untuk mencari Seutervoinen. Selama Tahun Pemakaman, dia kembali ke Teyvat dan memperkenalkan Abyss ke dunia dalam upaya yang gagal untuk menangkis Prinsip Surgawi yang menyerang, tetapi gagal dan dibunuh oleh mereka
+    </p>
+</div>
+
+<footer>© Hoyo Creators</footer>
+
+<script>
+
+function dark(){
+    document.body.classList.toggle("dark-mode");
+}
+
+function createParticles(){
+    const container = document.getElementById("particles");
+    for(let i=0; i<70; i++){
+        let s = document.createElement("span");
+        s.style.left = Math.random()*100 + "%";
+        s.style.animationDelay = Math.random()*6 + "s";
+        container.appendChild(s);
+    }
+}
+createParticles();
+
+window.addEventListener("scroll",()=>{
+    document.querySelectorAll(".reveal").forEach(el=>{
+        if(el.getBoundingClientRect().top < innerHeight - 80){
+            el.classList.add("active");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
